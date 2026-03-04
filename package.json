@@ -1,0 +1,21 @@
+{
+  "name": "linktree",
+  "version": "1.0.0",
+  "description": "``` amogelang-linktree/ ├── index.html          ← Main page (all content lives here) ├── style.css           ← All styles ├── script.js           ← Tab switching + email form logic └── assets/     ├── images/         ← Photos go here     │   ├── hero.jpg            ← Cover photo (replaces placeholder)     │   ├── thumb-yt-1.jpg      ← YouTube video thumbnails     │   ├── thumb-yt-2.jpg     │   ├── thumb-yt-3.jpg     │   ├── thumb-tt-1.jpg      ← TikTok video thumbnails     │   ├── thumb-tt-2.jpg     │   ├── thumb-tt-3.jpg     │   ├── product-1.jpg       ← Shop product images     │   ├── product-2.jpg     │   ├── product-3.jpg     │   ├── product-4.jpg     │   ├── press-vogue.jpg     ← Press feature images     │   ├── press-drum.jpg     │   ├── press-forbes.jpg     │   └── press-elle.jpg     ├── fonts/           ← (optional) Self-hosted fonts if going offline     ├── icons/           ← (optional) SVG icon files     └── videos/          ← (optional) Self-hosted video files",
+  "main": "script.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "serve": "live-server ./",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "nodemon": "^3.1.14",
+    "stripe": "^20.4.0"
+  }
+}

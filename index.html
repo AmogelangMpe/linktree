@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <!-- mobile-first viewport; `viewport-fit=cover` lets the page extend under
+       the notch on modern devices. -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Amogelang Mpe</title>
+
+  <!-- Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=DM+Sans:wght@300;400;500&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════
+       HERO
+       Replace the .hero-placeholder div with:
+       <img src="assets/images/hero.jpg" alt="Amogelang Mpe" />
+       once you have your cover photo ready.
+  ══════════════════════════════════════ -->
+  <div class="hero">
+    <div class="hero-placeholder">
+      <span>your photo here</span>
+      <div class="upload-hint">cover image → assets/images/hero.jpg</div>
+    </div>
+    <div class="hero-fade"></div>
+    <div class="hero-actions">
+      <button class="hero-btn" id="share-btn" title="Share">
+        <!-- assets/icons/share.svg can replace this inline SVG -->
+        <svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+      </button>
+      <button class="hero-btn" title="Cart">
+        <svg viewBox="0 0 24 24"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+      </button>
+    </div>
+  </div>
+
+
+  <!-- ══════════════════════════════════════
+       PROFILE
+  ══════════════════════════════════════ -->
+  <div class="profile">
+    <div class="brand-name">Amogelang Mpe</div>
+    <div class="bio">
+      Content creator · Fashion &amp; Lifestyle · South Africa 🇿🇦<br />
+      Building something beautiful, one post at a time.
+    </div>
+  </div>
+
+
+  <!-- ══════════════════════════════════════
+       STATS BAR
+       Update numbers to match your real follower counts.
+  ══════════════════════════════════════ -->
+  <div class="stats-bar">
+    <div class="stat">
+      <span class="stat-num">124K</span>
+      <span class="stat-label">Instagram</span>
+    </div>
+    <div class="stat">
+      <span class="stat-num">89K</span>
+      <span class="stat-label">TikTok</span>
+    </div>
+    <div class="stat">
+      <span class="stat-num">41K</span>
+      <span class="stat-label">YouTube</span>
+    </div>
+  </div>
+
+
+  <!-- ══════════════════════════════════════
+       SOCIALS
+       Replace href="#" with your real profile URLs.
+       Icons are inline SVG — you can swap to <img src="assets/icons/instagram.svg"> if preferred.
+  ══════════════════════════════════════ -->
+  <div class="socials">
+    <a href="#" class="social-chip" title="Instagram">
+      <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.5" fill="currentColor" stroke="none"/></svg>
+    </a>
+    <a href="#" class="social-chip fill-icon" title="TikTok">
+      <svg viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.27 6.27 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.18 8.18 0 0 0 4.78 1.52V6.76a4.85 4.85 0 0 1-1.01-.07z"/></svg>
+    </a>
+    <a href="#" class="social-chip fill-icon" title="YouTube">
+      <svg viewBox="0 0 24 24"><path d="M23 7s-.3-1.9-1.1-2.7c-1.1-1.1-2.3-1.1-2.8-1.2C16.2 3 12 3 12 3s-4.2 0-7.1.1c-.6.1-1.7.1-2.8 1.2C1.3 5.1 1 7 1 7S.7 9.1.7 11.3v2c0 2.1.3 4.3.3 4.3s.3 1.9 1.1 2.7c1.1 1.1 2.5 1 3.1 1.1C7.2 21.7 12 21.7 12 21.7s4.2 0 7.1-.3c.6-.1 1.7-.1 2.8-1.2.8-.8 1.1-2.7 1.1-2.7s.3-2.1.3-4.3v-2C23.3 9.1 23 7 23 7zm-13.5 8.7V8.3l7.5 3.7-7.5 3.7z"/></svg>
+    </a>
+    <a href="#" class="social-chip" title="Facebook">
+      <svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+    </a>
+    <a href="#" class="social-chip" title="Email">
+      <svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 7l10 7 10-7"/></svg>
+    </a>
+  </div>
+
+
+  <!-- ══════════════════════════════════════
+       TAB NAVIGATION
+  ══════════════════════════════════════ -->
+  <div class="tabs-wrap">
+    <div class="tabs">
+      <button class="tab active" data-tab="videos">Videos</button>
+      <button class="tab" data-tab="shop">Shop</button>
+      <button class="tab" data-tab="events">Events</button>
+      <button class="tab" data-tab="press">Press</button>
+      <button class="tab" data-tab="connect">Connect</button>
+    </div>
+  </div>
+
+
+  <!-- ══════════════════════════════════════
+       SECTION: VIDEOS
+       To add real thumbnails, replace the .video-thumb div background with:
+       <img src="assets/images/thumb-video-1.jpg" alt="Video title" />
+       inside .video-thumb, and update the href to your video URL.
+  ══════════════════════════════════════ -->
+  <div id="sec-videos" class="section visible">
+    <div class="section-title">Latest Videos</div>
+
+    <div class="section-subtitle">YouTube</div>
+    <div class="video-scroll">
+
+      <a href="#" class="video-card">
+        <!-- Swap div for: <img src="assets/images/thumb-yt-1.jpg"> inside .video-thumb -->
+        <div class="video-thumb" style="background: linear-gradient(135deg, #dce4ec, #b0c0cc);">
+          <div class="play-btn"><svg viewBox="0 0 24 24"><path d="M5 3l14 9-14 9V3z"/></svg></div>
+        </div>
+        <div class="video-meta">
+          <div class="video-platform">YouTube</div>
+          <div class="video-title">My first time doing this — full story</div>
+        </div>
+      </a>
+
+      <a href="#" class="video-card">
+        <div class="video-thumb" style="background: linear-gradient(135deg, #ecdce8, #c0a8bc);">
+          <div class="play-btn"><svg viewBox="0 0 24 24"><path d="M5 3l14 9-14 9V3z"/></svg></div>
+        </div>
+        <div class="video-meta">
+          <div class="video-platform">YouTube</div>
+          <div class="video-title">Get Ready With Me — Autumn Looks</div>
+        </div>
+      </a>
+
+      <a href="#" class="video-card">
+        <div class="video-thumb" style="background: linear-gradient(135deg, #e8e4d4, #c4bca0);">
+          <div class="play-btn"><svg viewBox="0 0 24 24"><path d="M5 3l14 9-14 9V3z"/></svg></div>
+        </div>
+        <div class="video-meta">
+          <div class="video-platform">YouTube</div>
+          <div class="video-title">Day in my life — Johannesburg vlog</div>
+        </div>
+      </a>
+
+    </div><!-- /video-scroll -->
+
+    <div class="section-subtitle">TikTok</div>
+    <div class="video-scroll">
+
+      <a href="#" class="video-card">
+        <div class="video-thumb" style="background: linear-gradient(135deg, #d4ecd8, #a0c4a8);">
+          <div class="play-btn"><svg viewBox="0 0 24 24"><path d="M5 3l14 9-14 9V3z"/></svg></div>
+        </div>
+        <div class="video-meta">
+          <div class="video-platform">TikTok</div>
+          <div class="video-title">outfit check ✨ tell me what you think</div>
+        </div>
+      </a>
+
+      <a href="#" class="video-card">
+        <div class="video-thumb" style="background: linear-gradient(135deg, #ece4d8, #c8b8a4);">
+          <div class="play-btn"><svg viewBox="0 0 24 24"><path d="M5 3l14 9-14 9V3z"/></svg></div>
+        </div>
+        <div class="video-meta">
+          <div class="video-platform">TikTok</div>
+          <div class="video-title">POV: getting glam from scratch</div>
+        </div>
+      </a>
+
+      <a href="#" class="video-card">
+        <div class="video-thumb" style="background: linear-gradient(135deg, #d8dce8, #a8b0c4);">
+          <div class="play-btn"><svg viewBox="0 0 24 24"><path d="M5 3l14 9-14 9V3z"/></svg></div>
+        </div>
+        <div class="video-meta">
+          <div class="video-platform">TikTok</div>
+          <div class="video-title">answering your questions 💬</div>
+        </div>
+      </a>
+
+    </div><!-- /video-scroll -->
+  </div><!-- /sec-videos -->
+
+
+  <!-- ══════════════════════════════════════
+       SECTION: SHOP
+       Update hrefs to your real store links.
+       Product images go in assets/images/product-*.jpg
+  ══════════════════════════════════════ -->
+  <div id="sec-shop" class="section">
+    <div class="section-title">Shop My Picks</div>
+
+    <div class="section-subtitle">My Brand</div>
+    <a href="#" class="link-card">
+      <div class="link-card-thumb-placeholder" style="background: linear-gradient(135deg, #e0dcd4, #c8c0b4);">
+        <svg viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+      </div>
+      <div class="link-card-body">
+        <div class="link-card-title">Brand Name — Elevated Essentials</div>
+        <div class="link-card-sub">Shop my clothing line</div>
+      </div>
+      <div class="link-card-arrow">›</div>
+    </a>
+
+    <div class="section-subtitle">Favourites</div>
+    <a href="#" class="link-card">
+      <div class="link-card-thumb-placeholder" style="background: linear-gradient(135deg, #e8e0d8, #d0c4b8);">
+        <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+      </div>
+      <div class="link-card-body">
+        <div class="link-card-title">LTK — Curated Looks</div>
+        <div class="link-card-sub">Everything I'm wearing right now</div>
+      </div>
+      <div class="link-card-arrow">›</div>
+    </a>
+
+    <a href="#" class="link-card">
+      <div class="link-card-thumb-placeholder" style="background: linear-gradient(135deg, #dce8e0, #b8ccc0);">
+        <svg viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/></svg>
+      </div>
+      <div class="link-card-body">
+        <div class="link-card-title">Amazon Storefront</div>
+        <div class="link-card-sub">Affordable everyday finds</div>
+      </div>
+      <div class="link-card-arrow">›</div>
+    </a>
+
+    <a href="#" class="link-card">
+      <div class="link-card-thumb-placeholder" style="background: linear-gradient(135deg, #e8dce0, #ccb8bc);">
+        <svg viewBox="0 0 24 24"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+      </div>
+      <div class="link-card-body">
+        <div class="link-card-title">Poshmark Closet</div>
+        <div class="link-card-sub">Pre-loved pieces from my wardrobe</div>
+      </div>
+      <div class="link-card-arrow">›</div>
+    </a>
+
+    <div class="section-subtitle">Featured Products</div>
+    <div class="product-grid">
+
+      <a href="#" class="product-card">
+        <!-- Replace div with: <img class="product-img" src="assets/images/product-1.jpg" alt="Linen Co-ord Set"> -->
+        <div class="product-img" style="background: linear-gradient(135deg, #e0dcd4, #c4bcb0); display:flex; align-items:center; justify-content:center;">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="rgba(150,140,130,0.4)" stroke-width="1.5"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/></svg>
+        </div>
+        <div class="product-body">
+          <div class="product-name">Linen Co-ord Set</div>
+          <div class="product-price">R 1,200</div>
+        </div>
+      </a>
+
+      <a href="#" class="product-card">
+        <div class="product-img" style="background: linear-gradient(135deg, #dce4e0, #b4c4bc); display:flex; align-items:center; justify-content:center;">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="rgba(130,150,140,0.4)" stroke-width="1.5"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/></svg>
+        </div>
+        <div class="product-body">
+          <div class="product-name">Ribbed Bodysuit</div>
+          <div class="product-price">R 480</div>
+        </div>
+      </a>
+
+      <a href="#" class="product-card">
+        <div class="product-img" style="background: linear-gradient(135deg, #ecdce8, #c8b0c4); display:flex; align-items:center; justify-content:center;">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="rgba(150,130,148,0.4)" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M8 12s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+        </div>
+        <div class="product-body">
+          <div class="product-name">Velvet Blazer</div>
+          <div class="product-price">R 1,850</div>
+        </div>
+      </a>
+
+      <a href="#" class="product-card">
+        <div class="product-img" style="background: linear-gradient(135deg, #e8e8d8, #c4c4a4); display:flex; align-items:center; justify-content:center;">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="rgba(140,140,110,0.4)" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        </div>
+        <div class="product-body">
+          <div class="product-name">Silk Slip Dress</div>
+          <div class="product-price">R 960</div>
+        </div>
+      </a>
+
+    </div><!-- /product-grid -->
+  </div><!-- /sec-shop -->
+
+
+  <!-- ══════════════════════════════════════
+       SECTION: EVENTS
+       Update dates, names, locations, and hrefs.
+       event-tag classes: default (grey) or "live" (red)
+  ══════════════════════════════════════ -->
+  <div id="sec-events" class="section">
+    <div class="section-title">Events &amp; Appearances</div>
+
+    <a href="#" class="event-card">
+      <div class="event-date-box">
+        <div class="event-month">Mar</div>
+        <div class="event-day">15</div>
+      </div>
+      <div class="event-info">
+        <div class="event-name">Spring/Summer Launch Party</div>
+        <div class="event-loc">Sandton City, Johannesburg</div>
+      </div>
+      <div class="event-tag live">Soon</div>
+    </a>
+
+    <a href="#" class="event-card">
+      <div class="event-date-box">
+        <div class="event-month">Apr</div>
+        <div class="event-day">02</div>
+      </div>
+      <div class="event-info">
+        <div class="event-name">AFI Cape Town Fashion Week</div>
+        <div class="event-loc">Cape Town International Convention Centre</div>
+      </div>
+      <div class="event-tag">Free</div>
+    </a>
+
+    <a href="#" class="event-card">
+      <div class="event-date-box">
+        <div class="event-month">Apr</div>
+        <div class="event-day">20</div>
+      </div>
+      <div class="event-info">
+        <div class="event-name">Creator Brunch — Jo'burg Edition</div>
+        <div class="event-loc">Rosebank, Johannesburg</div>
+      </div>
+      <div class="event-tag">Invite</div>
+    </a>
+
+    <a href="#" class="event-card">
+      <div class="event-date-box">
+        <div class="event-month">May</div>
+        <div class="event-day">10</div>
+      </div>
+      <div class="event-info">
+        <div class="event-name">Live Q&amp;A — IG Live</div>
+        <div class="event-loc">Instagram · 7pm SAST</div>
+      </div>
+      <div class="event-tag live">Live</div>
+    </a>
+
+  </div><!-- /sec-events -->
+
+
+  <!-- ══════════════════════════════════════
+       SECTION: PRESS
+       Replace press-img divs with real images:
+       <img class="press-img" src="assets/images/press-vogue.jpg" alt="Vogue SA">
+  ══════════════════════════════════════ -->
+  <div id="sec-press" class="section">
+    <div class="section-title">In the Press</div>
+
+    <div class="press-grid">
+
+      <a href="#" class="press-card">
+        <div class="press-img" style="background: linear-gradient(135deg, #c8d8e8, #90a8c0); display:flex; align-items:center; justify-content:center;">
+          <span style="font-family:'Playfair Display',serif; font-style:italic; font-size:13px; color:#fff; letter-spacing:1px;">Vogue SA</span>
+        </div>
+        <div class="press-body">
+          <div class="press-outlet">Vogue South Africa</div>
+          <div class="press-title">Amogelang on building a brand with intention</div>
+        </div>
+      </a>
+
+      <a href="#" class="press-card">
+        <div class="press-img" style="background: linear-gradient(135deg, #e8d8c8, #c0a890); display:flex; align-items:center; justify-content:center;">
+          <span style="font-family:'DM Sans',sans-serif; font-size:10px; color:#fff; letter-spacing:2px; text-transform:uppercase;">DRUM</span>
+        </div>
+        <div class="press-body">
+          <div class="press-outlet">Drum Magazine</div>
+          <div class="press-title">The New Wave of African Style Creators</div>
+        </div>
+      </a>
+
+      <a href="#" class="press-card">
+        <div class="press-img" style="background: linear-gradient(135deg, #d8e8d8, #a0c0a0); display:flex; align-items:center; justify-content:center;">
+          <span style="font-family:'DM Sans',sans-serif; font-size:10px; color:#fff; letter-spacing:2px; text-transform:uppercase;">Forbes</span>
+        </div>
+        <div class="press-body">
+          <div class="press-outlet">Forbes Africa</div>
+          <div class="press-title">30 Under 30 — Creators to Watch</div>
+        </div>
+      </a>
+
+      <a href="#" class="press-card">
+        <div class="press-img" style="background: linear-gradient(135deg, #e8d8e8, #c0a0c0); display:flex; align-items:center; justify-content:center;">
+          <span style="font-family:'Playfair Display',serif; font-style:italic; font-size:11px; color:#fff;">Elle SA</span>
+        </div>
+        <div class="press-body">
+          <div class="press-outlet">Elle South Africa</div>
+          <div class="press-title">Style Icons of the New Generation</div>
+        </div>
+      </a>
+
+    </div><!-- /press-grid -->
+
+    <div class="divider"></div>
+    <div class="section-subtitle" style="margin-top: 20px;">Gifting &amp; Collabs</div>
+    <a href="#" class="link-card">
+      <div class="link-card-thumb-placeholder" style="background: linear-gradient(135deg, #e0dcd4, #c8c0b4);">
+        <svg viewBox="0 0 24 24"><path d="M20 12v10H4V12"/><path d="M22 7H2v5h20V7z"/><path d="M12 22V7"/><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></svg>
+      </div>
+      <div class="link-card-body">
+        <div class="link-card-title">Gifting &amp; Collaboration Survey</div>
+        <div class="link-card-sub">Partner with me — take the survey</div>
+      </div>
+      <div class="link-card-arrow">›</div>
+    </a>
+
+  </div><!-- /sec-press -->
+
+
+  <!-- ══════════════════════════════════════
+       SECTION: CONNECT
+       Update email address and links.
+  ══════════════════════════════════════ -->
+  <div id="sec-connect" class="section">
+    <div class="section-title">Let's Connect</div>
+
+    <div class="email-block">
+      <h3>Stay in the loop</h3>
+      <p>Be the first to know about new content, drops, events, and exclusive access.</p>
+      <div class="email-row">
+        <input id="email-input" class="email-input" type="email" placeholder="your@email.com" />
+        <button id="email-submit-btn" class="email-submit">Join</button>
+      </div>
+    </div>
+
+    <div class="section-subtitle">Direct Links</div>
+
+    <a href="#" class="link-card">
+      <div class="link-card-thumb-placeholder" style="background: linear-gradient(135deg, #dce4ec, #b0c0cc);">
+        <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+      </div>
+      <div class="link-card-body">
+        <div class="link-card-title">Brand / PR Enquiries</div>
+        <div class="link-card-sub">For partnerships and campaigns</div>
+      </div>
+      <div class="link-card-arrow">›</div>
+    </a>
+
+    <a href="mailto:hello@amogelangmpe.com" class="link-card">
+      <div class="link-card-thumb-placeholder" style="background: linear-gradient(135deg, #ecdce8, #c0a8bc);">
+        <svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 7l10 7 10-7"/></svg>
+      </div>
+      <div class="link-card-body">
+        <div class="link-card-title">Email Me Directly</div>
+        <div class="link-card-sub">hello@amogelangmpe.com</div>
+      </div>
+      <div class="link-card-arrow">›</div>
+    </a>
+
+    <a href="#" class="link-card">
+      <div class="link-card-thumb-placeholder" style="background: linear-gradient(135deg, #d4ecd8, #a0c4a8);">
+        <svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+      </div>
+      <div class="link-card-body">
+        <div class="link-card-title">Community — Join the Group</div>
+        <div class="link-card-sub">WhatsApp community &amp; fan updates</div>
+      </div>
+      <div class="link-card-arrow">›</div>
+    </a>
+
+  </div><!-- /sec-connect -->
+
+
+  <!-- Script -->
+  <script src="script.js"></script>
+
+</body>
+</html>
